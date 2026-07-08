@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="aurora"></div>
+    <div class="bg-glow glow-one"></div>
+    <div class="bg-glow glow-two"></div>
+
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-heart"></div>
+      <h1>Just For My YangPi ❤️</h1>
+      <p>Open my heart and operate it?</p>
+      <p> Kidding Relapse Muna</p>
+      <button id="startBtn" class="main-btn">Opened ML</button>
+    </div>
+
+    <div class="music-panel glass">
+      <button id="playPauseBtn" class="music-toggle" aria-label="Play or pause music">
+        <span class="music-icon">♫</span>
+      </button>
+      <input id="volume" type="range" min="0" max="1" step="0.01" value="0.45" />
+    </div>
+
+    <audio id="bgMusic" preload="auto" loop>
+      <source src="./FELIP - 'Moving Closer' (Official Audio).mp3" type="audio/mpeg" />
+    </audio>
+
+    <main class="main-shell">
+      <section class="hero glass">
+        <div class="hero-copy">
+          <p class="eyebrow">My Very Long Sweet Message For YOU</p>
+          <h2>Every moment with you feels like a sweet dream.</h2>
+          <p>
+            I built this page for my baby to remind her as a tiny universe of memories, and all the love I carry for you.
+          </p>
+          <a class="main-btn" href="#letter">Read Here</a>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="webcam-toy-photo14.jpg"
+            alt="Romantic scenery"
+            loading="lazy"
+          />
+          <div class="heart-badge">♡</div>
+        </div>
+      </section>
+
+      <section class="gallery-section">
+        <div class="section-heading">
+          <p class="eyebrow">Our beautiful memories</p>
+          <h3>Captured in soft light</h3>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card polaroid glass">
+            <img src="https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=800&q=80" alt="Lovely moment" loading="lazy" />
+            <div class="caption">The day the world felt slower</div>
+          </article>
+          <article class="gallery-card heart-frame glass">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="Love in bloom" loading="lazy" />
+            <div class="caption">A bloom of us</div>
+          </article>
+          <article class="gallery-card floating-card glass">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80" alt="Together forever" loading="lazy" />
+            <div class="caption">Forever in my heart</div>
+          </article>
+          <article class="gallery-card polaroid glass">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Warm memories" loading="lazy" />
+            <div class="caption">Golden hours with you</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="letter-section glass" id="letter">
+        <div class="section-heading">
+          <p class="eyebrow">A love letter</p>
+          <h3>My heart speaks softly to yours</h3>
+        </div>
+        <div class="letter-content">
+          <p class="letter-line" data-text="My love, if I could hold every beautiful thing in the world, I would place it in your hands."></p>
+          <p class="letter-line" data-text="You are the calm in my storms, the warmth in my quiet, and the glow that makes ordinary days feel magical."></p>
+          <p class="letter-line" data-text="Thank you for being my favorite place to return to, my sweetest memory, and the love I will choose again and again."></p>
+          <p class="letter-line" data-text="I love you forever, and if forever means more than a lifetime, then I will spend it loving you."></p>
+        </div>
+      </section>
+
+      <section class="timeline-section">
+        <div class="section-heading">
+          <p class="eyebrow">Our timeline</p>
+          <h3>Moments I will never forget</h3>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item glass">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" alt="First memory" loading="lazy" />
+            <div>
+              <p class="date">April 2025</p>
+              <h4>Our second date</h4>
+              <p>The moment na nahuhulog na pala ako.</p>
+            </div>
+          </article>
+          <article class="timeline-item glass">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Special date" loading="lazy" />
+            <div>
+              <p class="date">April 10 2025</p>
+              <h4>ARO Miming</h4>
+              <p>Our first bye-bye kiss.</p>
+            </div>
+          </article>
+          <article class="timeline-item glass">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=80" alt="Forever memory" loading="lazy" />
+            <div>
+              <p class="date">March 8 2025</p>
+              <h4>2nd Marahuyo Date</h4>
+              <p>My 1049 baby.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="scrapbook-section glass">
+        <div class="section-heading">
+          <p class="eyebrow">Scrapbook</p>
+          <h3>Little pieces of us</h3>
+        </div>
+        <div class="scrapbook-grid">
+          <article class="scrapbook-card card-one">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=80" alt="Memory card" loading="lazy" />
+          </article>
+          <article class="scrapbook-card card-two">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80" alt="Memory card" loading="lazy" />
+          </article>
+          <article class="scrapbook-card card-three">
+            <img src="https://images.unsplash.com/photo-1525206809752-65312b8c2c5b?auto=format&fit=crop&w=700&q=80" alt="Memory card" loading="lazy" />
+          </article>
+        </div>
+      </section>
+
+      <section class="ending-section">
+        <div class="ending-heart">❤</div>
+        <h3>Thank you for being the most beautiful part of my life ❤️</h3>
+        <p>I love you forever.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
